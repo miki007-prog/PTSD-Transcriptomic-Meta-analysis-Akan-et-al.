@@ -1,6 +1,8 @@
-MIT License
+MIT License (original analysis code only)
 
 Copyright (c) 2026 Mikail Akan
+
+This license applies only to original analysis code authored by Mikail Akan in this package. It does not grant rights to third-party data, including NCBI/GEO inputs; see their source terms and notices.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
